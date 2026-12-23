@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BW",
+  "name": "Botswana"
+ },
+ "at": "2026-12-23T10:13:19Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 364,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 364,
+   "bytes": 27729,
+   "south": -26.636,
+   "north": -17.7902
+  }
+ ],
+ "bytes": 27729,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 2,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 2,
+    "bytes": 432
+   }
+  ],
+  "bytes": 432,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

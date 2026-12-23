@@ -4,8 +4,9 @@ The named places and the cities of **Botswana** (BW), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 5,091 places in 1 part(s) of this repository
+- 15,956 places in 2 part(s) of this repository
 - 693 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 364 transport stops and 2 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -25,8 +26,8 @@ The cities and towns this repository names — **9 cities**, **28 towns** and 65
 | Kanye | city | -24.9766 | 25.3359 |
 | Maun | city | -19.9861 | 23.4224 |
 | Mochudi | city | -24.3829 | 26.1489 |
+| Serowe | city | -22.4051 | 26.7194 |
 | Serowe | city | -22.3978 | 26.7033 |
-| Serowe | city | -22.3873 | 26.7152 |
 | Tsabong | city | -26.0218 | 22.4010 |
 | Bokaa | town | -24.4261 | 26.0169 |
 | D'kar | town | -21.5192 | 21.9437 |

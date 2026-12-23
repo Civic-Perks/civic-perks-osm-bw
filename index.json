@@ -4,36 +4,56 @@
   "iso": "BW",
   "name": "Botswana"
  },
- "at": "2026-12-05T08:53:42Z",
+ "at": "2026-12-23T10:13:19Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 5091,
+ "count": 15956,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 5091,
-   "bytes": 390092
+   "count": 13038,
+   "bytes": 899773,
+   "south": -26.9315,
+   "north": -19.3707
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 2918,
+   "bytes": 206734,
+   "south": -19.3707,
+   "north": -17.7769
   }
  ],
- "bytes": 390092,
+ "bytes": 1106507,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 693,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 693,
-    "bytes": 46665
+    "bytes": 46656,
+    "south": -26.8955,
+    "north": -17.7774
    }
   ],
-  "bytes": 46665,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 46656
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T10:13:19Z",
+  "count": 364,
+  "routes": 2,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-bw",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 1784
+ "cells": 4074
 }
